@@ -1,12 +1,14 @@
 # actuar.group brand system
 
-The signature of actuar.group, the group behind Actuar, Toletus, Ediz, Pague.lá, FácilFit and Tickou, with its usage rules and every file ready to download.
+The signature and the symbol of actuar.group, the group behind Actuar, Toletus, Ediz, Pague.lá, FácilFit and Tickou, with their usage rules and every file ready to download.
 
 `index.html` is the brand system page (in Portuguese), live at https://actuar-group.github.io/brand-system/.
 
 ## The idea
 
-The group is the frame, the brands are the color. The signature is letters only, with no symbol, always in black or white. The dot between "actuar" and "group" is the only place that may take a color, and only when the group signs one of its brands.
+The group is the frame, the brands are the color. The signature is the full name in letters, always in black or white. The dot between "actuar" and "group" is the only place that may take a color, and only when the group signs one of its brands.
+
+Where the name does not fit (avatar, favicon, app icon) the group uses the Actuar symbol, alone and in a single color. Symbol and full name never appear together: the logo that joins both belongs to Actuar, the product.
 
 ## Structure
 
@@ -14,7 +16,9 @@ The group is the frame, the brands are the color. The signature is letters only,
 .
 ├── index.html      Brand system page
 ├── signature/      The signature: horizontal and stacked, on light and on dark
+├── symbol/         The symbol in a single color, and the favicon
 ├── endorsement/    The signature with the dot in a brand's color
+├── social/         Ready-to-upload images for social networks
 ├── original/       The original drawing, kept for reference
 └── ref/            Logos of sister brands, used only by the examples on the page
 ```
@@ -30,6 +34,16 @@ The group is the frame, the brands are the color. The signature is letters only,
 
 SVG, PNG (transparent background) and PDF (outlined).
 
+### symbol/ · the symbol, alone and in one color
+
+| File | Use |
+|---|---|
+| `actuar-group-symbol-on-dark` | White symbol, on dark backgrounds. **Default** for avatars and icons. |
+| `actuar-group-symbol-on-light` | Black symbol, on light backgrounds. |
+| `favicon.ico` | White symbol on a black square, 16 to 64 px. |
+
+SVG and PNG. It is the official Actuar symbol in a single color; the three colors stay with Actuar, the product.
+
 ### endorsement/ · the dot in a brand's color
 
 For "uma empresa actuar.group" next to a brand's logo. One file per brand, on light and on dark, in SVG and PNG.
@@ -39,6 +53,17 @@ For "uma empresa actuar.group" next to a brand's logo. One file per brand, on li
 | `actuar-group-actuar-on-light` / `-on-dark` | Actuar orange `#FB5423` |
 | `actuar-group-toletus-on-light` / `-on-dark` | Toletus orange `#F04C23` |
 | `actuar-group-ediz-on-light` / `-on-dark` | Ediz blue `#0D7BFF` |
+
+### social/ · social networks
+
+| File | Use |
+|---|---|
+| `actuar-group-linkedin-avatar-on-dark` | LinkedIn page logo, 800 × 800. |
+| `actuar-group-linkedin-avatar-on-light` | Same, on a light background. |
+| `actuar-group-linkedin-cover` | LinkedIn page cover, 2256 × 382 (twice 1128 × 191). "actuar." with "group" enlarged on the same baseline. |
+| `actuar-group-linkedin-cover-dot` | Alternative cover, with the dot enlarged. |
+
+The avatar carries the symbol and the cover carries the letters, so the two never repeat each other.
 
 ### original/ · reference
 
@@ -60,6 +85,7 @@ The group has no color of its own. Any color near the signature belongs to a bra
 ## Rules
 
 - Letters are always black or white. Never colored, never with a gradient.
+- The symbol is always alone and in one color, black or white. Never next to the full name, never in the three Actuar colors.
 - Only the dot takes a color, one at a time, and only when signing that brand.
 - Horizontal first. Use the stacked version when the available width is less than three times the height.
 - Minimum size: 16 px tall on screen (30 px for the stacked version).
