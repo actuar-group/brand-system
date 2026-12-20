@@ -54,6 +54,7 @@ For "uma empresa actuar.group" next to a brand's logo. One file per brand, on li
 | `actuar-group-toletus-on-light` / `-on-dark` | Toletus orange `#F04C23` |
 | `actuar-group-ediz-on-light` / `-on-dark` | Ediz blue `#0D7BFF` |
 | `actuar-group-facilfit-on-light` / `-on-dark` | FácilFit coral `#FD4B69` |
+| `actuar-group-paguela-on-light` / `-on-dark` | Pague.lá violet `#8E42FF` |
 
 ### social/ · social networks
 
@@ -102,3 +103,4 @@ The whole kit in one file: [actuar-group-brand-kit.zip](https://github.com/actua
 - Toletus: https://toletus.github.io/brand-system/
 - Ediz: https://edizeducation.github.io/brand-system/
 - FácilFit: https://facilfit.github.io/brand-system/
+- Pague.lá: https://paguela.github.io/brand-system/
