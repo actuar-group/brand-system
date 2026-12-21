@@ -64,6 +64,7 @@ For "uma empresa actuar.group" next to a brand's logo. One file per brand, on li
 | `actuar-group-linkedin-avatar-on-light` | Same, on a light background. |
 | `actuar-group-linkedin-cover` | LinkedIn page cover, 2256 × 382 (twice 1128 × 191). "actuar." with "group" enlarged on the same baseline. |
 | `actuar-group-linkedin-cover-dot` | Alternative cover, with the dot enlarged. |
+| `actuar-group-linkedin-cover-personal` | LinkedIn personal profile cover, 1584 × 396. Same drawing as the page cover, placed to the right so the profile photo does not cover "actuar.". |
 
 The avatar carries the symbol and the cover carries the letters, so the two never repeat each other.
 
