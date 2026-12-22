@@ -1,6 +1,6 @@
 # actuar.group brand system
 
-The signature and the symbol of actuar.group, the group behind Actuar, Toletus, Ediz, Pague.lá, FácilFit and Tickou, with their usage rules and every file ready to download.
+The signature and the symbol of actuar.group, the group behind Actuar, Toletus, Ediz, Pague.lá, FácilFit, trei.no and Tickou, with their usage rules and every file ready to download.
 
 `index.html` is the brand system page (in Portuguese), live at https://actuar-group.github.io/brand-system/.
 
@@ -55,6 +55,7 @@ For "uma empresa actuar.group" next to a brand's logo. One file per brand, on li
 | `actuar-group-ediz-on-light` / `-on-dark` | Ediz blue `#0D7BFF` |
 | `actuar-group-facilfit-on-light` / `-on-dark` | FácilFit coral `#FD4B69` |
 | `actuar-group-paguela-on-light` / `-on-dark` | Pague.lá violet `#8E42FF` |
+| `actuar-group-treino-on-light` / `-on-dark` | trei.no green: `#2FBF4A` on light, `#4CE364` on dark |
 
 ### social/ · social networks
 
@@ -105,3 +106,4 @@ The whole kit in one file: [actuar-group-brand-kit.zip](https://github.com/actua
 - Ediz: https://edizeducation.github.io/brand-system/
 - FácilFit: https://facilfit.github.io/brand-system/
 - Pague.lá: https://paguela.github.io/brand-system/
+- trei.no: https://trei-no.github.io/brand-system/
