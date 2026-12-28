@@ -56,6 +56,7 @@ For "uma empresa actuar.group" next to a brand's logo. One file per brand, on li
 | `actuar-group-facilfit-on-light` / `-on-dark` | FácilFit coral `#FD4B69` |
 | `actuar-group-paguela-on-light` / `-on-dark` | Pague.lá violet `#8E42FF` |
 | `actuar-group-treino-on-light` / `-on-dark` | trei.no green: `#2FBF4A` on light, `#4CE364` on dark |
+| `actuar-group-tickou-on-light` / `-on-dark` | Tickou magenta `#F41E6B` |
 
 ### social/ · social networks
 
@@ -107,3 +108,4 @@ The whole kit in one file: [actuar-group-brand-kit.zip](https://github.com/actua
 - FácilFit: https://facilfit.github.io/brand-system/
 - Pague.lá: https://paguela.github.io/brand-system/
 - trei.no: https://trei-no.github.io/brand-system/
+- Tickou: https://tickou-app.github.io/brand-system/
