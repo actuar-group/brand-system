@@ -19,8 +19,9 @@ Where the name does not fit (avatar, favicon, app icon) the group uses the Actua
 ├── symbol/         The symbol in a single color, and the favicon
 ├── endorsement/    The signature with the dot in a brand's color
 ├── social/         Ready-to-upload images for social networks
+├── wallpaper/      Wallpapers for desktop and phone
 ├── original/       The original drawing, kept for reference
-└── ref/            Logos of sister brands, used only by the examples on the page
+└── ref/            Logos of sister brands and small previews, used only by the page
 ```
 
 ### signature/ · the signature
@@ -71,6 +72,18 @@ For "uma empresa actuar.group" next to a brand's logo. One file per brand, on li
 
 The avatar carries the symbol and the cover carries the letters, so the two never repeat each other.
 
+### wallpaper/ · desktop and phone
+
+Every drawing comes in `-desktop` (5120 × 2880) and `-phone` (1440 × 3120), each `-on-dark` and `-on-light`. On the phone the top stays free for the clock.
+
+| File | Use |
+|---|---|
+| `actuar-group-wallpaper-brands` | The signature and the eight brand logos, all in one color. |
+| `actuar-group-wallpaper-group` | "actuar." with "group" enlarged in gray on the same baseline. |
+| `actuar-group-wallpaper-symbol` | The symbol enlarged and cropped, in graphite on black or gray on white. |
+
+The logos are the official one-color versions of each brand, set in plain white or black. A new brand in the group means a new `brands` wallpaper.
+
 ### original/ · reference
 
 `actuar-group-original-white.svg` is the drawing as published at https://actuar.group. In every other file the stroke of "group" was thickened from 0.96 to 1.86 units (on a height of 40) so it holds at small sizes.
@@ -91,7 +104,7 @@ The group has no color of its own. Any color near the signature belongs to a bra
 ## Rules
 
 - Letters are always black or white. Never colored, never with a gradient.
-- The symbol is always alone and in one color, black or white. Never next to the full name, never in the three Actuar colors.
+- The symbol is always alone and in one color, black or white. Never next to the full name, never in the three Actuar colors. Only exception: the gray, cropped symbol of the wallpapers.
 - Only the dot takes a color, one at a time, and only when signing that brand.
 - Horizontal first. Use the stacked version when the available width is less than three times the height.
 - Minimum size: 16 px tall on screen (30 px for the stacked version).
